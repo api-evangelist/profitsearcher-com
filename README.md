@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ProfitSearcher provides a free research catalog API that allows programmatic access to market research signals, need gaps, and reports. Users can query the REST API without sign‑up to retrieve data on signals, needs, reports, and other research assets, supporting developers building market‑analysis tools.
+ProfitSearcher offers a free, publicly accessible API that delivers market research data, including product revenue signals, keyword trends, unmet needs, and full research reports. Developers can query the REST endpoints without registration to integrate research insights into applications, dashboards, or analytical tools, enabling data‑driven decision‑making across industries.
 
-**Areas:** Company
+**Areas:** Company · Research · MarketData · API · Free · Signals
 
 ## ProfitSearcher on APIs.io
 
@@ -74,20 +74,83 @@ Everything profiled for ProfitSearcher is published on APIs.io rather than in th
 
 ### APIs (1)
 
-- ProfitSearcher API — Programmatic access to market research signals, need gaps, and reports via a free REST API.
+- [ProfitSearcher API](https://apis.io/apis/profitsearcher-com/profitsearcher-api/) — Programmatic access to market research signals, need gaps, and reports via a free REST API.
 
-_These APIs get their own pages on APIs.io at the next catalog build, and this README is re-rendered with links when they do._
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [ProfitSearcher Domain Security](https://apis.io/security/profitsearcher-com/profitsearcher-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [ProfitSearcher Plans Pricing](https://apis.io/plans/profitsearcher-com/profitsearcher-com-plans-pricing/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://profitsearcher.com)
+- [Website](https://www.profitsearcher.com)
 - [Documentation](https://profitsearcher.com/en/help/api)
+- [Getting started](https://www.profitsearcher.com/zh/help/get-started)
+- [Pricing](https://www.profitsearcher.com/zh/pricing)
+- [Support](https://www.profitsearcher.com/en/help)
+- [Terms of service](https://www.profitsearcher.com/en/terms)
+- [Privacy policy](https://www.profitsearcher.com/en/privacy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/profitsearcher-com/](https://apis.io/providers/profitsearcher-com/).
+**Kin Score 19.9** — emerging · rubric 0.30.0 · scored 2026-12-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 60.7 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 26.2 |
+| Access clarity | 48.5 |
+
+**Agent readiness 3.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/profitsearcher-com/](https://apis.io/providers/profitsearcher-com/).
 
 ## How this profile is made
 
